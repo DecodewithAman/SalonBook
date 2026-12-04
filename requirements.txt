@@ -1,1 +1,8 @@
 
+streamlit
+supabase
+pandas
+plotly
+pillow
+python-dotenv
+
